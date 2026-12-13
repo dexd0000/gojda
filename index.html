@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12372a" />
+    <title>Wildly — мир диких животных</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="#top" aria-label="Wildly на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M16 27c-6.5-4.6-10-9.3-10-14.1C6 8.7 8.7 6 12 6c2.2 0 3.5 1.2 4 2.5C16.5 7.2 17.8 6 20 6c3.3 0 6 2.7 6 6.9C26 17.7 22.5 22.4 16 27Z"/></svg>
+        </span>
+        <span>Wildly</span>
+      </a>
+
+      <nav class="nav" aria-label="Главная навигация">
+        <a class="active" href="#animals">Животные</a>
+        <a href="#habitats">Среда обитания</a>
+        <a href="#facts">Интересное</a>
+      </nav>
+
+      <button class="icon-button" id="menuButton" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Познавай природу</p>
+          <h1 id="heroTitle">Мир диких<br /><em>животных</em></h1>
+          <p class="intro">Откройте для себя удивительные виды и отправляйтесь в путешествие по самым диким уголкам планеты.</p>
+          <a class="primary-button" href="#animals">
+            Смотреть животных
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="hero-visual">
+          <div class="sun" aria-hidden="true"></div>
+          <div class="blob"></div>
+          <div class="hero-animal" role="img" aria-label="Иллюстрация лисы">
+            <span class="ear ear-left"></span>
+            <span class="ear ear-right"></span>
+            <span class="fox-head">
+              <span class="fox-face">
+                <i class="eye eye-left"></i>
+                <i class="eye eye-right"></i>
+                <i class="nose"></i>
+              </span>
+            </span>
+            <span class="fox-body"></span>
+            <span class="tail"></span>
+          </div>
+          <span class="float-card float-card-top">
+            <strong>4 100+</strong>
+            <small>видов млекопитающих</small>
+          </span>
+          <span class="float-card float-card-bottom">
+            <span class="pulse"></span>
+            <span><strong>62</strong><small>страны в проекте</small></span>
+          </span>
+        </div>
+      </section>
+
+      <section class="animals-section" id="animals">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark"><span></span> Животные мира</p>
+            <h2>Встречайте обитателей<br />нашей планеты</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Фильтр животных">
+            <button class="filter active" type="button" data-filter="all">Все</button>
+            <button class="filter" type="button" data-filter="mammals">Млекопитающие</button>
+            <button class="filter" type="button" data-filter="birds">Птицы</button>
+            <button class="filter" type="button" data-filter="marine">Морские</button>
+          </div>
+        </div>
+
+        <div class="animal-grid">
+          <article class="animal-card" data-category="mammals">
+            <button class="favorite" type="button" aria-label="Добавить лису в избранное">♡</button>
+            <div class="animal-art fox-art" aria-hidden="true"><div class="mini-fox"><i></i><b></b></div></div>
+            <div class="card-content">
+              <p>Лес</p>
+              <h3>Рыжая лиса</h3>
+              <span>Vulpes vulpes</span>
+            </div>
+          </article>
+
+          <article class="animal-card" data-category="mammals">
+            <button class="favorite" type="button" aria-label="Добавить слона в избранное">♡</button>
+            <div class="animal-art elephant-art" aria-hidden="true"><div class="mini-elephant"><i></i><b></b></div></div>
+            <div class="card-content">
+              <p>Саванна</p>
+              <h3>Африканский слон</h3>
+              <span>Loxodonta africana</span>
+            </div>
+          </article>
+
+          <article class="animal-card" data-category="birds">
+            <button class="favorite" type="button" aria-label="Добавить попугая в избранное">♡</button>
+            <div class="animal-art parrot-art" aria-hidden="true"><div class="mini-parrot"><i></i><b></b></div></div>
+            <div class="card-content">
+              <p>Тропики</p>
+              <h3>Красный ара</h3>
+              <span>Ara macao</span>
+            </div>
+          </article>
+
+          <article class="animal-card" data-category="marine">
+            <button class="favorite" type="button" aria-label="Добавить кита в избранное">♡</button>
+            <div class="animal-art whale-art" aria-hidden="true"><div class="mini-whale"><i></i><b></b></div></div>
+            <div class="card-content">
+              <p>Океан</p>
+              <h3>Горбатый кит</h3>
+              <span>Megaptera novaeangliae</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="habitats" id="habitats">
+        <p class="eyebrow"><span></span> Среда обитания</p>
+        <h2>Земля полна удивительных<br />миров</h2>
+        <div class="habitat-list">
+          <button type="button" class="habitat active" data-habitat="forest"><span>01</span>Леса<small>31%</small></button>
+          <button type="button" class="habitat" data-habitat="ocean"><span>02</span>Океаны<small>70%</small></button>
+          <button type="button" class="habitat" data-habitat="savanna"><span>03</span>Саванны<small>20%</small></button>
+        </div>
+      </section>
+
+      <section class="facts" id="facts">
+        <div>
+          <p class="eyebrow dark"><span></span> Факт дня</p>
+          <h2>Природа знает<br />секреты выживания</h2>
+        </div>
+        <blockquote>
+          “У огромного голубого кита сердце весит столько же, сколько небольшой автомобиль.”
+          <cite>— Природа планеты Земля</cite>
+        </blockquote>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">W</span><span>Wildly</span></a>
+      <p>Исследуйте мир бережно.</p>
+      <p>© 2026</p>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
